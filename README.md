@@ -19,4 +19,4 @@ npm run dev
 
 ## Vercel
 
-URL da aplicação: (por preencher depois do deploy)
+URL da aplicação: https://diwnext-eta.vercel.app
