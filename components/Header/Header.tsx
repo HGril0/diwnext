@@ -1,0 +1,15 @@
+import Link from "next/link";
+
+export default function Header() {
+  return (
+    <header className="flex flex-col items-center gap-2">
+      <h1>React & Next.js</h1>
+      <nav className="flex gap-4">
+        <Link href="/" className="underline">Início</Link>
+        <Link href="/sobre" className="underline">Sobre</Link>
+        <Link href="/caracteristicas" className="underline">Características</Link>
+        <Link href="/tecnologias" className="underline">Tecnologias</Link>
+      </nav>
+    </header>
+  );
+}

@@ -1,0 +1,16 @@
+[
+  { "id": "html", "title": "HTML", "image": "html.svg", "description": "Linguagem de marcação que define a estrutura e o conteúdo das páginas web.", "rating": 5 },
+  { "id": "css", "title": "CSS", "image": "css.svg", "description": "Linguagem de estilos que controla cores, tipografia e layout das páginas.", "rating": 4 },
+  { "id": "tailwind-css", "title": "Tailwind CSS", "image": "tailwind.svg", "description": "Framework de CSS com classes utilitárias para estilizar diretamente no HTML/JSX.", "rating": 4 },
+  { "id": "javascript", "title": "JavaScript", "image": "javascript.svg", "description": "Linguagem que dá comportamento e interatividade às páginas web.", "rating": 5 },
+  { "id": "typescript", "title": "TypeScript", "image": "typescript.svg", "description": "JavaScript com tipos, que ajuda a detetar erros antes de executar o código.", "rating": 4 },
+  { "id": "json", "title": "JSON", "image": "json.svg", "description": "Formato de texto leve para guardar e trocar dados entre aplicações.", "rating": 4 },
+  { "id": "api-restful", "title": "API RESTful", "image": "api.svg", "description": "Interface que permite a uma aplicação pedir e enviar dados por HTTP (GET, POST...).", "rating": 4 },
+  { "id": "swagger", "title": "Swagger", "image": "swagger.svg", "description": "Ferramenta para documentar e experimentar APIs a partir de uma especificação OpenAPI.", "rating": 3 },
+  { "id": "github", "title": "GitHub", "image": "github.svg", "description": "Plataforma para guardar código com Git, colaborar e partilhar projetos.", "rating": 5 },
+  { "id": "codespaces", "title": "Codespaces", "image": "codespaces.svg", "description": "Ambiente de desenvolvimento na nuvem, aberto diretamente a partir de um repositório.", "rating": 4 },
+  { "id": "github-pages", "title": "GitHub Pages", "image": "githubpages.svg", "description": "Serviço gratuito para publicar sites estáticos a partir de um repositório.", "rating": 4 },
+  { "id": "react", "title": "React.js", "image": "react.svg", "description": "Biblioteca para criar interfaces com componentes reutilizáveis.", "rating": 5 },
+  { "id": "nextjs", "title": "Next.js", "image": "nextjs.svg", "description": "Framework sobre React com rotas por pastas, renderização no servidor e muito mais.", "rating": 5 },
+  { "id": "vercel", "title": "Vercel", "image": "vercel.svg", "description": "Plataforma para publicar aplicações web, com deploy automático a cada push.", "rating": 4 }
+]
