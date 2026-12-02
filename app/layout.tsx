@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import Header from "@/components/Header/Header";
+import Relogio from "@/components/Relogio/Relogio";
 
 export const metadata: Metadata = {
   title: "React & Next.js | DIW",
@@ -21,7 +22,7 @@ export default function RootLayout({
         <main className="bg-blue-200 text-gray-900 p-5 rounded-2xl max-w-2xl min-h-[70vh]">
           {children}
         </main>
-        <footer>DIW {data.getFullYear()}</footer>
+        <footer className="flex gap-2">DIW {data.getFullYear()} - <Relogio /></footer>
       </body>
     </html>
   );

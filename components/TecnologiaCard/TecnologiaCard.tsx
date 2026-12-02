@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Tecnologia } from "@/types/Tecnologia";
+import ContadorPersonalizado from "@/components/ContadorPersonalizado/ContadorPersonalizado";
 
 interface TecnologiaCardProps {
   tecnologia: Tecnologia;
@@ -21,6 +22,7 @@ export default function TecnologiaCard({ tecnologia }: TecnologiaCardProps) {
         {"★".repeat(tecnologia.rating)}
         {"☆".repeat(5 - tecnologia.rating)}
       </p>
+      <ContadorPersonalizado title={tecnologia.title} />
       <Link href={`/tecnologias/${tecnologia.id}`} className="underline">
         Ver detalhes
       </Link>
