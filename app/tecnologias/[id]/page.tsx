@@ -1,22 +1,17 @@
-import { notFound } from "next/navigation";
+"use client";
+
+import { useParams } from "next/navigation";
 import tecnologias from "@/app/data/tecnologias.json";
 import TecnologiaDetailsCard from "@/components/TecnologiaDetailsCard/TecnologiaDetailsCard";
 
-// diz ao Next quais são os ids possíveis, para gerar as páginas já no build
-export function generateStaticParams() {
-  return tecnologias.map((tecnologia) => ({ id: tecnologia.id }));
-}
-
-export default async function TecnologiaPage({
-  params,
-}: {
-  params: Promise<{ id: string }>;
-}) {
-  const { id } = await params;
+export default function TecnologiaPage() {
+  // B. O id vem do endereço (/tecnologias/html)
+  const { id } = useParams();
   const tecnologia = tecnologias.find((t) => t.id === id);
 
+  // G. Renderização
   if (!tecnologia) {
-    notFound();
+    return <p>Tecnologia não encontrada.</p>;
   }
 
   return <TecnologiaDetailsCard tecnologia={tecnologia} />;

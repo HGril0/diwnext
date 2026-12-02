@@ -1,10 +1,9 @@
 "use client";
 
-import { useLocalStorage } from "@/hooks/useLocalStorage";
+import { useState } from "react";
 
 const MIN = 0;
 const MAX = 10;
-const HISTORICO_INICIAL = [0];
 
 // 0 a 3 vermelho, 4 a 7 amarelo, 8 a 10 verde
 function corDoValor(valor: number) {
@@ -14,38 +13,26 @@ function corDoValor(valor: number) {
 }
 
 export default function Contador() {
-  //
-  // A. Gestão de Estados (ficam guardados no localStorage)
-  //
-  const [valor, setValor] = useLocalStorage<number>("contador-valor", 0);
-  const [historico, setHistorico] = useLocalStorage<number[]>(
-    "contador-historico",
-    HISTORICO_INICIAL
-  );
+  // A. Estados
+  const [valor, setValor] = useState(0);
+  const [historico, setHistorico] = useState([0]);
 
-  //
-  // E. Handlers (interação do utilizador)
-  //
+  // E. Handlers
   function alterar(novoValor: number) {
     // o contador nunca sai do intervalo [0 - 10]
     if (novoValor < MIN || novoValor > MAX) return;
-
     setValor(novoValor);
-    setHistorico((anterior) => [...anterior, novoValor]);
+    setHistorico([...historico, novoValor]);
   }
 
   function limparHistorico() {
     setHistorico([valor]);
   }
 
-  //
   // G. Renderização
-  //
   return (
     <div className="flex flex-col items-center gap-4">
-      <p
-        className={`text-5xl font-bold rounded-xl px-8 py-4 ${corDoValor(valor)}`}
-      >
+      <p className={`text-5xl font-bold rounded-xl px-8 py-4 ${corDoValor(valor)}`}>
         {valor}
       </p>
 
@@ -57,10 +44,7 @@ export default function Contador() {
         >
           - Decrementar
         </button>
-        <button
-          onClick={() => alterar(MIN)}
-          className="bg-white rounded px-4 py-2 shadow"
-        >
+        <button onClick={() => alterar(MIN)} className="bg-white rounded px-4 py-2 shadow">
           Reset
         </button>
         <button
@@ -79,10 +63,7 @@ export default function Contador() {
             <li key={indice}>{numero}</li>
           ))}
         </ul>
-        <button
-          onClick={limparHistorico}
-          className="bg-white rounded px-3 py-1 shadow mt-3 text-sm"
-        >
+        <button onClick={limparHistorico} className="bg-white rounded px-3 py-1 shadow mt-3 text-sm">
           Limpar histórico
         </button>
       </div>
