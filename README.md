@@ -9,6 +9,8 @@ App feita nos laboratórios 9 e 10 de Desenvolvimento de Interfaces Web (Univers
 - `/caracteristicas` - características do React e Next.js
 - `/tecnologias` - tecnologias exploradas (cards)
 - `/tecnologias/[id]` - detalhe de cada tecnologia
+- `/jokes` - lista de piadas com filtro por tipo (useSWR)
+- `/api/piadas` - rota do servidor (proxy) para a API externa de piadas
 
 ## Executar localmente
 

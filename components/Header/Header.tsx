@@ -11,6 +11,7 @@ export default function Header() {
         <Link href="/tecnologias" className="underline">Tecnologias</Link>
         <Link href="/contador" className="underline">Contador</Link>
         <Link href="/input" className="underline">Input</Link>
+        <Link href="/jokes" className="underline">Piadas</Link>
       </nav>
     </header>
   );
